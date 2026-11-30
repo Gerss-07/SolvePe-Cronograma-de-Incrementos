@@ -1,0 +1,306 @@
+{
+  "app": "SolvePe Cronograma",
+  "version": 2,
+  "semanas": [
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16"
+  ],
+  "tareas": [
+    {
+      "block": "Requisitos generales",
+      "name": "Definición del problema y alcance de SolvePe",
+      "code": "RG-01",
+      "detail": "Análisis",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "block": "Requisitos generales",
+      "name": "Identificación de stakeholders y necesidades",
+      "code": "RG-02",
+      "detail": "Investigación",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 1,
+      "end": 2
+    },
+    {
+      "block": "Requisitos generales",
+      "name": "Recolección de evidencias y justificación del proyecto",
+      "code": "RG-03",
+      "detail": "Fundamentación",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "block": "Requisitos generales",
+      "name": "Redacción de objetivos, ODS y beneficios",
+      "code": "RG-04",
+      "detail": "Documentación",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 2,
+      "end": 3
+    },
+    {
+      "block": "Planificación",
+      "name": "Definición del modelo incremental de SolvePe",
+      "code": "PL-01",
+      "detail": "Planificación",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 3,
+      "end": 3
+    },
+    {
+      "block": "Planificación",
+      "name": "Asignación de roles, responsables y entregables",
+      "code": "PL-02",
+      "detail": "Organización",
+      "resp": "Gersson Garay",
+      "status": "Completada",
+      "start": 3,
+      "end": 4
+    },
+    {
+      "block": "Planificación",
+      "name": "Elaboración del cronograma de actividades por incremento",
+      "code": "PL-03",
+      "detail": "Diagrama de gestión",
+      "resp": "Gersson Garay",
+      "status": "Completada",
+      "start": 4,
+      "end": 4
+    },
+    {
+      "block": "Planificación",
+      "name": "Planificación de hitos y entregas del proyecto",
+      "code": "PL-04",
+      "detail": "Seguimiento",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "block": "Incremento 1",
+      "name": "Análisis del módulo de gestión de usuarios",
+      "code": "I1-01",
+      "detail": "Análisis",
+      "resp": "Gersson Garay",
+      "status": "Completada",
+      "start": 4,
+      "end": 5
+    },
+    {
+      "block": "Incremento 1",
+      "name": "Diseño del registro e inicio de sesión",
+      "code": "I1-02",
+      "detail": "Diseño UI",
+      "resp": "Gersson Garay",
+      "status": "Completada",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "block": "Incremento 1",
+      "name": "Análisis del registro de incidencias",
+      "code": "I1-03",
+      "detail": "Casos de uso",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 5,
+      "end": 5
+    },
+    {
+      "block": "Incremento 1",
+      "name": "Diseño e implementación del formulario de reporte",
+      "code": "I1-04",
+      "detail": "Ciudadano",
+      "resp": "Kerry Espinoza",
+      "status": "Completada",
+      "start": 5,
+      "end": 6
+    },
+    {
+      "block": "Incremento 1",
+      "name": "Pruebas del flujo de registro de usuario e incidencia",
+      "code": "I1-05",
+      "detail": "QA",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "block": "Incremento 2",
+      "name": "Análisis de validación y reglas de atención",
+      "code": "I2-01",
+      "detail": "Operador",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 6,
+      "end": 6
+    },
+    {
+      "block": "Incremento 2",
+      "name": "Diseño del panel de bandeja y priorización",
+      "code": "I2-02",
+      "detail": "Diseño UI",
+      "resp": "Kerry Espinoza",
+      "status": "Completada",
+      "start": 6,
+      "end": 7
+    },
+    {
+      "block": "Incremento 2",
+      "name": "Implementación de validación, rechazo y asignación",
+      "code": "I2-03",
+      "detail": "Operador",
+      "resp": "Andrea Gamboa",
+      "status": "Completada",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "block": "Incremento 2",
+      "name": "Pruebas de asignación y solicitud de reasignación",
+      "code": "I2-04",
+      "detail": "QA",
+      "resp": "Rafael Malpartida",
+      "status": "Completada",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "block": "Incremento 3",
+      "name": "Análisis del proceso de atención de la entidad",
+      "code": "I3-01",
+      "detail": "Entidad responsable",
+      "resp": "Rafael Malpartida",
+      "status": "Completada",
+      "start": 7,
+      "end": 7
+    },
+    {
+      "block": "Incremento 3",
+      "name": "Diseño del panel de avances y solución",
+      "code": "I3-02",
+      "detail": "Diseño UI",
+      "resp": "Andrea Gamboa",
+      "status": "Completada",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "block": "Incremento 3",
+      "name": "Implementación del registro de evidencias y solución",
+      "code": "I3-03",
+      "detail": "Entidad",
+      "resp": "Andrea Gamboa",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Incremento 3",
+      "name": "Pruebas de atención, evidencia y cierre técnico",
+      "code": "I3-04",
+      "detail": "QA",
+      "resp": "Kerry Espinoza",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Incremento 4",
+      "name": "Análisis del seguimiento y confirmación ciudadana",
+      "code": "I4-01",
+      "detail": "Ciudadano",
+      "resp": "Rafael Malpartida",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Incremento 4",
+      "name": "Diseño del historial, estados y notificaciones",
+      "code": "I4-02",
+      "detail": "Diseño UI",
+      "resp": "Andrea Gamboa",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Incremento 4",
+      "name": "Implementación de confirmación y reapertura",
+      "code": "I4-03",
+      "detail": "Seguimiento",
+      "resp": "Rafael Malpartida",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Incremento 4",
+      "name": "Pruebas del flujo completo de seguimiento",
+      "code": "I4-04",
+      "detail": "QA",
+      "resp": "Kerry Espinoza",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Sistema completo",
+      "name": "Integración de los cuatro incrementos",
+      "code": "SC-01",
+      "detail": "Integración",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    },
+    {
+      "block": "Sistema completo",
+      "name": "Revisión del prototipo móvil y consistencia visual",
+      "code": "SC-02",
+      "detail": "IHC / Prototipo",
+      "resp": "Gersson Garay",
+      "status": "Completada",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "block": "Sistema completo",
+      "name": "Validación de requisitos atómicos y casos de uso",
+      "code": "SC-03",
+      "detail": "Correcciones",
+      "resp": "Kerry Espinoza",
+      "status": "Completada",
+      "start": 7,
+      "end": 8
+    },
+    {
+      "block": "Sistema completo",
+      "name": "Preparación de informe final y sustentación",
+      "code": "SC-04",
+      "detail": "Cierre",
+      "resp": "Equipo",
+      "status": "Completada",
+      "start": 8,
+      "end": 8
+    }
+  ]
+}
